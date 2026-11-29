@@ -4,7 +4,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <div>
-          <h2>TravelEase ✈</h2>
+          <h2>Roamora ✈️🌍</h2>
           <p>Explore the world, one journey at a time.</p>
         </div>
 
@@ -15,7 +15,7 @@ function Footer() {
 
         <div>
           <h3>Contact Us</h3>
-          <p>Email: info@travelease.com</p>
+          <p>Email: hello.roamora@example.com</p>
         </div>
       </div>
 

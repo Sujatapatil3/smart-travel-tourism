@@ -1,10 +1,11 @@
+
 import { Link } from "react-router-dom";
 
 function Header() {
   return (
     <header className="header">
       <div className="logo">
-        <span>✈</span> TravelEase
+        <span></span> Roamora✈️🌍
       </div>
 
       <nav className="navbar">
@@ -12,7 +13,8 @@ function Header() {
         <Link to="/destinations">Destinations</Link>
         <Link to="/packages">Packages</Link>
         <Link to="/favorites">Favorites</Link>
-        <Link to="/inquiry">Contact</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
       </nav>
     </header>
   );

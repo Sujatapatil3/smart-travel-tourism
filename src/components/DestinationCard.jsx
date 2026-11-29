@@ -1,4 +1,6 @@
 
+import { Link } from "react-router-dom";
+
 function DestinationCard({ destination }) {
   return (
     <div className="destination-card">
@@ -17,6 +19,13 @@ function DestinationCard({ destination }) {
         <p>
           <strong>Estimated Price: {destination.price}</strong>
         </p>
+
+        <Link
+          to={`/destinations/${destination.id}`}
+          className="details-link"
+        >
+          View Details
+        </Link>
       </div>
     </div>
   );

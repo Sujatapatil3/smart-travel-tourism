@@ -17,7 +17,7 @@ function Home() {
 
           <p>
             Explore breathtaking destinations, experience new cultures
-            and create unforgettable memories.
+            and create unforgettable memories.✨
           </p>
 
           <div className="search-box">
