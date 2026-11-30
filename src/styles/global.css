@@ -731,3 +731,60 @@ main h1 {
     font-size: 26px;
   }
 }
+
+/* Tour Package Highlights */
+
+.package-highlights-title {
+  color: #176b45;
+  font-size: 16px;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+.package-highlights {
+  padding-left: 20px;
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.destination-filters > div {
+  flex: 1;
+  min-width: 200px;
+}
+
+.destination-filters label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #123d2b;
+}
+
+
+/* Package filters layout */
+
+.destination-filters > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.destination-filters > div input,
+.destination-filters > div select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.destination-filters label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #123d2b;
+}
+
+@media (max-width: 600px) {
+  .destination-filters > div {
+    width: 100%;
+  }
+}

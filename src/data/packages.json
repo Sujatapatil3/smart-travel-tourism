@@ -5,20 +5,97 @@
     "name": "Bali Beach Holiday",
     "destination": "Bali, Indonesia",
     "duration": "5 Days / 4 Nights",
-    "price": "₹45,000"
+    "durationDays": 5,
+    "price": "₹45,000",
+    "highlights": [
+      "Beautiful tropical beaches",
+      "Uluwatu Temple visit",
+      "Traditional Balinese culture",
+      "Sunset beach experience"
+    ]
   },
   {
     "id": 2,
     "name": "Switzerland Adventure",
     "destination": "Switzerland",
     "duration": "7 Days / 6 Nights",
-    "price": "₹85,000"
+    "durationDays": 7,
+    "price": "₹85,000",
+    "highlights": [
+      "Beautiful Swiss Alps",
+      "Scenic mountain train journey",
+      "Lake Geneva visit",
+      "Snow-covered landscapes"
+    ]
   },
   {
     "id": 3,
     "name": "Paris City Tour",
     "destination": "Paris, France",
     "duration": "4 Days / 3 Nights",
-    "price": "₹75,000"
+    "durationDays": 4,
+    "price": "₹75,000",
+    "highlights": [
+      "Eiffel Tower visit",
+      "Louvre Museum",
+      "Seine River experience",
+      "Explore Parisian streets"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Varanasi Spiritual Journey",
+    "destination": "Varanasi, Uttar Pradesh, India",
+    "duration": "3 Days / 2 Nights",
+    "durationDays": 3,
+    "price": "₹8,000",
+    "highlights": [
+      "Kashi Vishwanath Temple",
+      "Ganga Aarti at Dashashwamedh Ghat",
+      "Morning boat ride on the Ganges",
+      "Explore the ancient ghats"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Ayodhya Temple Tour",
+    "destination": "Ayodhya, Uttar Pradesh, India",
+    "duration": "2 Days / 1 Night",
+    "durationDays": 2,
+    "price": "₹6,000",
+    "highlights": [
+      "Shri Ram Janmabhoomi Temple",
+      "Hanuman Garhi Temple",
+      "Kanak Bhawan",
+      "Explore the sacred city"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Tirupati Balaji Darshan",
+    "destination": "Tirupati, Andhra Pradesh, India",
+    "duration": "2 Days / 1 Night",
+    "durationDays": 2,
+    "price": "₹7,500",
+    "highlights": [
+      "Sri Venkateswara Temple",
+      "Tirumala Hills",
+      "Sri Padmavathi Ammavari Temple",
+      "Explore Tirupati"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Char Dham Yatra",
+    "destination": "Uttarakhand, India",
+    "duration": "10 Days / 9 Nights",
+    "durationDays": 10,
+    "price": "₹35,000",
+    "highlights": [
+      "Yamunotri Temple",
+      "Gangotri Temple",
+      "Kedarnath Temple",
+      "Badrinath Temple"
+    ]
   }
 ]
