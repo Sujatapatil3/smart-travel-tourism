@@ -2,7 +2,7 @@
 
 A React-based travel website where users can explore destinations, browse tour packages, search and filter destinations, and submit travel inquiries.
 
-## Features
+## Features-
 - Explore travel destinations
 - Browse tour packages
 - Search and filter destinations by category and budget
