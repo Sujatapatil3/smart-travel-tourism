@@ -24,7 +24,7 @@ npm run dev
 ```
 
 ## Project Status
-🚧 Work in Progress — More features and improvements are yet to be completed.
+🚧 Work in Progress — More features and improvements are yet to be completed..
 
 ## Author
 **Sujata Patil**
